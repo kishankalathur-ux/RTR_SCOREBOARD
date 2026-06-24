@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RTR Scoreboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <div class="top-row">
+    <div class="team-column">
+      <button id="extraA">+1 Extra A</button>
+      <button id="dropA">Drop A</button>
+    </div>
+
+    <div class="center-panel">
+      <video id="camera" autoplay playsinline></video>
+      <div id="mainDisplay">Main Display</div>
+      <div id="countdownDisplay">Countdown</div>
+    </div>
+
+    <div class="team-column">
+      <button id="extraB">+1 Extra B</button>
+      <button id="dropB">Drop B</button>
+    </div>
+  </div>
+
+  <div class="bottom-row">
+    <button id="broadcast">Broadcast</button>
+    <button id="timeout">Timeout</button>
+    <button id="catch">Catch</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
